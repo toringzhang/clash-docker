@@ -65,6 +65,8 @@ jobs:
           file: Dockerfile
           context: .
           push: true
+          provenance: false
+          sbom: false
           tags: |
             toringzhang/clash:latest
             toringzhang/clash:${{ steps.determine_version.outputs.version }}
